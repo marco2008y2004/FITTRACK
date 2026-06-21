@@ -1,0 +1,26 @@
+Nombre: luciana
+Peso: 79
+Altura: 1.45
+IMC: 37.57
+-----------------------
+Fecha: 21/06/2026 01:55:10 p. m.
+Nombre: luciana
+Peso: 59 kg
+Altura: 1.55 m
+IMC: 24.56
+Categoría: Peso normal
+--------------------------------
+Fecha: 21/06/2026 01:55:45 p. m.
+Nombre: luciana
+Peso: 70 kg
+Altura: 1.56 m
+IMC: 28.76
+Categoría: Sobrepeso
+--------------------------------
+Fecha: 21/06/2026 05:12:53 p. m.
+Nombre: luciana
+Peso: 60 kg
+Altura: 1.7 m
+IMC: 20.76
+Categoría: Peso normal
+--------------------------------
